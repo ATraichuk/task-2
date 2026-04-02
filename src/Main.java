@@ -33,7 +33,7 @@ public class Main {
             if (st.isEmpty()) {
                 System.out.println("Brackets in string are balanced");
             } else {
-                System.out.println("There are some not closed bracket at the end of string");
+                System.out.println("There are some not closed brackets at the end of string");
             }
     }
 }
